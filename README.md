@@ -8,7 +8,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/%E2%97%8F_Open_to_opportunities-14B8A6?style=flat-square&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Lahore%2C_Pakistan-0D1117?style=flat-square&labelColor=0D1117&color=30363D" />
 </p>
 
 <p align="center">
