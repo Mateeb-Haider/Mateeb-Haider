@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:064E3B,55:10B981,100:18181B&amp;text=Mateeb%20Haider&amp;fontSize=58&amp;fontColor=FAFAFA&amp;fontAlignY=36&amp;desc=builds%20products%20and%20open-source%20tools&amp;descSize=18&amp;descAlignY=58&amp;descColor=D1FAE5&amp;animation=fadeIn" width="100%" alt="Mateeb Haider builds products and open-source tools">
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=10B981&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=40&amp;lines=Software+Engineer+%C2%B7+Lahore%2C+Pakistan;Google+Summer+of+Code+2026+%40+FOSSASIA;Turning+messy+requirements+into+shipped+code" alt="Software Engineer, GSoC 2026 at FOSSASIA">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=10B981&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=40&amp;lines=Software+Engineer;Google+Summer+of+Code+2026+%40+FOSSASIA;Turning+messy+requirements+into+shipped+code" alt="Software Engineer, GSoC 2026 at FOSSASIA">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ### Hey, I'm Mateeb
 
-I'm a software engineer based in Lahore, Pakistan. Most of my time goes into open source at FOSSASIA and into building SaaS, marketplace and voice AI products.
+I'm a software engineer. Most of my time goes into open source at FOSSASIA and into building SaaS, marketplace and voice AI products.
 
 Founders bring me in when there's a product to get out the door, and teams bring me in when something in production is broken and nobody knows why. Both usually end with a merged pull request and a short write-up of what went wrong.
 
